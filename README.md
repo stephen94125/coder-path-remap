@@ -10,11 +10,9 @@ https://github.com/stephen94125/coder-path-remap.git
 
 ## Status
 
-* [o] Codex
+* [x] Codex
 * [ ] Claude Code
 * [ ] anti
-
-`[o]` means the target has been tested in a real local migration. The unchecked items are placeholders for future adapters. Because apparently one AI tool storing local project state in a surprising place was not enough entertainment.
 
 ## What problem does this solve?
 
